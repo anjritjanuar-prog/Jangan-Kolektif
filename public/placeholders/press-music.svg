@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#c8ff00"/>
+  <rect x="70" y="70" width="1060" height="760" fill="#0c0c0a"/>
+  <circle cx="365" cy="445" r="210" fill="#f3efe4"/>
+  <circle cx="365" cy="445" r="70" fill="#0c0c0a"/>
+  <rect x="640" y="190" width="360" height="68" fill="#f3efe4"/>
+  <rect x="640" y="305" width="420" height="68" fill="#f3efe4"/>
+  <rect x="640" y="420" width="290" height="68" fill="#f3efe4"/>
+  <text x="75" y="845" fill="#f3efe4" font-family="Arial Black, Arial" font-size="76">MUSIC FIELD NOTE</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#0c0c0a"/>
+  <rect x="80" y="80" width="300" height="300" fill="#c8ff00"/>
+  <rect x="250" y="250" width="300" height="300" fill="#f3efe4"/>
+  <rect x="420" y="420" width="300" height="300" fill="#c8ff00"/>
+  <text x="70" y="815" fill="#f3efe4" font-family="Arial Black, Arial" font-size="72">CITY ARCHIVE</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0c0c0a"/>
+  <rect x="90" y="80" width="1020" height="390" fill="#c8ff00"/>
+  <path d="M420 160 L780 338 L420 515 Z" fill="#0c0c0a"/>
+  <text x="90" y="590" fill="#f3efe4" font-family="Arial Black, Arial" font-size="74">LIVE SESSION</text>
+</svg>

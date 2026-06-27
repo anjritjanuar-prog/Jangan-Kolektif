@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#c8ff00"/>
+  <text x="70" y="220" fill="#0c0c0a" font-family="Arial Black, Arial" font-size="140">NIGHT</text>
+  <text x="70" y="370" fill="#0c0c0a" font-family="Arial Black, Arial" font-size="140">POSTER</text>
+  <rect x="80" y="500" width="740" height="230" fill="#0c0c0a"/>
+</svg>

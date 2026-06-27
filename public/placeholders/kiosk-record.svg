@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f3efe4"/>
+  <circle cx="450" cy="450" r="310" fill="#0c0c0a"/>
+  <circle cx="450" cy="450" r="145" fill="#c8ff00"/>
+  <circle cx="450" cy="450" r="38" fill="#0c0c0a"/>
+  <text x="120" y="815" fill="#0c0c0a" font-family="Arial Black, Arial" font-size="64">LOCAL SIGNAL</text>
+</svg>

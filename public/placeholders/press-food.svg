@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f3efe4"/>
+  <circle cx="450" cy="390" r="260" fill="#0c0c0a"/>
+  <circle cx="450" cy="390" r="170" fill="#c8ff00"/>
+  <circle cx="450" cy="390" r="75" fill="#f3efe4"/>
+  <rect x="130" y="700" width="640" height="42" fill="#0c0c0a"/>
+  <text x="130" y="815" fill="#0c0c0a" font-family="Arial Black, Arial" font-size="78">ALLEY TABLE</text>
+</svg>

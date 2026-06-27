@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675">
+  <rect width="900" height="675" fill="#f3efe4"/>
+  <rect x="90" y="110" width="720" height="280" fill="#0c0c0a"/>
+  <circle cx="250" cy="250" r="70" fill="#c8ff00"/>
+  <circle cx="450" cy="250" r="70" fill="#c8ff00"/>
+  <circle cx="650" cy="250" r="70" fill="#c8ff00"/>
+  <text x="85" y="560" fill="#0c0c0a" font-family="Arial Black, Arial" font-size="70">TABLE TALK</text>
+</svg>

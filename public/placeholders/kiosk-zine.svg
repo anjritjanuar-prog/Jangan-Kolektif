@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f3efe4"/>
+  <rect x="210" y="90" width="480" height="680" fill="#0c0c0a"/>
+  <rect x="255" y="145" width="390" height="150" fill="#c8ff00"/>
+  <text x="255" y="570" fill="#f3efe4" font-family="Arial Black, Arial" font-size="80">VOL.01</text>
+</svg>

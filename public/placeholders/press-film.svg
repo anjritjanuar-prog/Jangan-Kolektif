@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f3efe4"/>
+  <rect x="80" y="110" width="740" height="520" fill="#0c0c0a"/>
+  <rect x="130" y="160" width="165" height="420" fill="#c8ff00"/>
+  <rect x="365" y="160" width="165" height="420" fill="#f3efe4"/>
+  <rect x="600" y="160" width="165" height="420" fill="#c8ff00"/>
+  <text x="80" y="760" fill="#0c0c0a" font-family="Arial Black, Arial" font-size="82">SHORT FILM</text>
+</svg>
